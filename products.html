@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore the live REYA MART product catalogue.">
+  <meta name="theme-color" content="#0b3478">
+  <title>Explore Products | REYA MART</title>
+  <link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/liquid-glass.css">
+  <link rel="stylesheet" href="/css/home.css"><link rel="stylesheet" href="/css/products.css"><link rel="stylesheet" href="/css/explore-live.css">
+  <link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/images/reya-icon.svg" type="image/svg+xml">
+</head>
+<body class="home-page explore-page">
+  <div class="announcement"><span>🚀 Free Shipping on orders above ₹999</span><i></i><span>7 Days Easy Return</span><i></i><span>Secure Payments</span><span class="welcome">Live product catalogue · REYA MART 💙</span></div>
+  <header class="home-header">
+    <a class="home-logo" href="/" aria-label="REYA MART home"><span class="logo-mark">🛍</span><span>REYA <b>MART</b></span></a>
+    <nav class="home-nav" aria-label="Main navigation"><a href="/">⌂ Home</a><a class="active" href="/products.html">▦ Explore</a><a href="/categories.html">▦ Categories</a><a href="/products.html?sort=price-low">🔥 Deals</a><a href="/account.html">♙ Account</a></nav>
+    <form id="searchForm" class="home-search"><span>⌕</span><input id="searchInput" placeholder="Search products and brands..." aria-label="Search products"></form>
+    <div class="home-actions"><a href="/account.html" aria-label="Account">♙</a><a href="/cart.html" aria-label="Cart">🛒<small id="cartCount">0</small></a></div>
+  </header>
+  <main class="explore-main">
+    <section class="explore-hero"><div><span class="hero-pill">✨ DISCOVER THE COLLECTION</span><h1>Find your next<br><strong>favourite product.</strong></h1><p>Browse the REYA MART catalogue with live prices and stock availability.</p><a class="hero-cta" href="#productSection">Shop all products <b>→</b></a></div><div class="explore-hero-art" aria-hidden="true"><span>📱</span><span>🎧</span><span>⌚</span><span>💻</span></div></section>
+    <section class="home-categories explore-categories" id="categoryList" aria-label="Shop by category"><button class="category-chip active" data-category="all">All Products</button></section>
+    <section class="home-deals explore-products" id="productSection">
+      <div class="home-section-heading explore-heading"><div><h2>🛍 Explore Products</h2><p id="productTotal">Loading live catalogue…</p></div><div class="explore-tools"><span class="live-indicator"><i></i> LIVE CATALOGUE</span><label for="sortSelect">Sort</label><select id="sortSelect"><option value="default">Recommended</option><option value="newest">Newest</option><option value="price-low">Price: Low to High</option><option value="price-high">Price: High to Low</option><option value="name">Name: A to Z</option></select><button id="refreshProducts" type="button">↻ Refresh</button></div></div>
+      <div id="loadingMessage" class="explore-status"><span class="explore-spinner"></span>Loading products from REYA MART…</div>
+      <div id="productGrid" class="home-product-grid explore-product-grid"></div>
+      <div id="emptyMessage" class="explore-status" hidden><h3>No products found</h3><p>Try another search or category.</p><button id="resetFilters" class="primary">Show all products</button></div>
+      <div id="errorMessage" class="explore-status" hidden><h3>Unable to load products</h3><p id="errorText">Check your server connection.</p><button id="retryButton" class="primary">Try again</button></div>
+      <p class="last-updated" id="lastUpdated">Waiting for catalogue data…</p>
+    </section>
+    <section class="home-trust"><div><b>🚚 Free delivery</b><span>On eligible orders above ₹999</span></div><div><b>🔒 Secure checkout</b><span>Protected payment process</span></div><div><b>↩ Easy returns</b><span>7-day return window</span></div><div><b>💬 REYA MART</b><span>Shop smart, live better</span></div></section>
+  </main>
+  <footer class="home-footer">REYA MART · Your everyday shopping destination · © 2026</footer>
+  <div class="product-modal" id="productModal" hidden><div class="modal-overlay" id="modalOverlay"></div><div class="product-modal-content"><button class="modal-close" id="modalClose" aria-label="Close">&times;</button><div id="modalProductDetails"></div></div></div>
+  <script src="/js/products.js" defer></script><script src="/js/theme.js"></script><script src="/js/pwa.js"></script>
+</body></html>

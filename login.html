@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | REYA MART</title>
+
+    <link rel="stylesheet" href="/css/login.css">
+    <link rel="stylesheet" href="/css/liquid-glass.css">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/images/reya-icon.svg" type="image/svg+xml"></head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="/products.html" class="logo">
+            REYA <span>MART</span>
+        </a>
+
+        <a href="/products.html" class="back-link">
+            Back to Store
+        </a>
+    </header>
+
+    <!-- LOGIN SECTION -->
+    <main class="login-container">
+
+        <section class="login-card">
+
+            <div class="brand-icon">R</div>
+
+            <h1>Welcome Back</h1>
+
+            <p class="subtitle">
+                Sign in to your REYA MART account
+            </p>
+
+            <!-- LOGIN FORM -->
+            <form id="loginForm">
+
+                <label for="email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                    required
+                >
+
+                <label for="password">Password</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <button type="submit" id="loginBtn">
+                    LOGIN
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+
+            <p class="register-text">
+                Don't have an account?
+                <a href="/register.html">Create Account</a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- LOGIN JAVASCRIPT -->
+    <script src="/js/login.js"></script>
+
+<script src="/js/theme.js"></script>
+<script src="/js/pwa.js"></script>
+</body>
+</html>

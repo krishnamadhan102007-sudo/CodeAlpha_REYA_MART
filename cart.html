@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | REYA MART</title>
+
+    <link rel="stylesheet" href="/css/cart.css">
+    <link rel="stylesheet" href="/css/liquid-glass.css">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/images/reya-icon.svg" type="image/svg+xml"></head>
+
+<body>
+
+<header class="cart-header">
+    <a href="/" class="brand">
+        <span class="brand-icon">R</span>
+        REYA <span>MART</span>
+    </a>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/products.html">Explore Products</a>
+        <a href="/orders.html">My Orders</a>
+    </nav>
+</header>
+
+<main class="cart-container">
+
+    <div class="page-heading">
+        <div>
+            <span class="eyebrow">YOUR SHOPPING BAG</span>
+            <h1>Shopping Cart</h1>
+            <p id="cartItemCount">0 items in your cart</p>
+        </div>
+
+        <a href="/products.html" class="continue-link">
+            ← Continue Shopping
+        </a>
+    </div>
+
+    <div class="cart-layout">
+
+        <section class="cart-products">
+
+            <div class="cart-table-heading">
+                <span>PRODUCT DETAILS</span>
+                <span>PRICE</span>
+            </div>
+
+            <div id="cartItems"></div>
+
+            <div id="emptyCart" class="empty-cart" hidden>
+                <div class="empty-icon">🛒</div>
+                <h2>Your cart is empty!</h2>
+                <p>You haven't added any products yet.</p>
+                <a href="/products.html" class="shop-button">
+                    Start Shopping
+                </a>
+            </div>
+
+        </section>
+
+        <aside class="order-summary">
+
+            <h2>Order Summary</h2>
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <strong id="subtotal">₹0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Shipping</span>
+                <strong id="shipping">₹0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Discount</span>
+                <strong id="discount">₹0</strong>
+            </div>
+
+            <div class="summary-divider"></div>
+
+            <div class="summary-row total-row">
+                <span>Total</span>
+                <strong id="total">₹0</strong>
+            </div>
+
+            <button id="checkoutButton" class="checkout-button">
+                Proceed to Checkout →
+            </button>
+
+            <p class="secure-note">🔒 Secure checkout</p>
+
+            <a href="/products.html" class="back-link">
+                Continue Shopping
+            </a>
+
+        </aside>
+
+    </div>
+
+</main>
+
+<footer class="cart-footer">
+    <h2>REYA MART</h2>
+    <p>Your everyday shopping destination.</p>
+    <p>© 2026 REYA MART. All rights reserved.</p>
+</footer>
+
+<script src="/js/cart.js" defer></script>
+
+<script src="/js/theme.js"></script>
+<script src="/js/pwa.js"></script>
+</body>
+</html>

@@ -1,0 +1,287 @@
+[
+  {
+    "page": 1,
+    "src": "/images/products/pdf-page-01.jpg",
+    "label": "Phone colour lineup"
+  },
+  {
+    "page": 2,
+    "src": "/images/products/pdf-page-02.jpg",
+    "label": "iPhone product view"
+  },
+  {
+    "page": 3,
+    "src": "/images/products/pdf-page-03.jpg",
+    "label": "iPhone product view"
+  },
+  {
+    "page": 4,
+    "src": "/images/products/pdf-page-04.jpg",
+    "label": "iPhone product view"
+  },
+  {
+    "page": 5,
+    "src": "/images/products/pdf-page-05.jpg",
+    "label": "Targus backpack"
+  },
+  {
+    "page": 6,
+    "src": "/images/products/pdf-page-06.jpg",
+    "label": "Product image reference"
+  },
+  {
+    "page": 7,
+    "src": "/images/products/pdf-page-07.jpg",
+    "label": "Product image reference"
+  },
+  {
+    "page": 8,
+    "src": "/images/products/pdf-page-08.jpg",
+    "label": "Product image reference"
+  },
+  {
+    "page": 9,
+    "src": "/images/products/pdf-page-09.jpg",
+    "label": "Laptop stand"
+  },
+  {
+    "page": 10,
+    "src": "/images/products/pdf-page-10.jpg",
+    "label": "Laptop stand with laptop"
+  },
+  {
+    "page": 11,
+    "src": "/images/products/pdf-page-11.jpg",
+    "label": "Laptop stand with laptop"
+  },
+  {
+    "page": 12,
+    "src": "/images/products/pdf-page-12.jpg",
+    "label": "USB-C hub"
+  },
+  {
+    "page": 13,
+    "src": "/images/products/pdf-page-13.jpg",
+    "label": "USB-C hub"
+  },
+  {
+    "page": 14,
+    "src": "/images/products/pdf-page-14.jpg",
+    "label": "USB-C hub and adapters"
+  },
+  {
+    "page": 15,
+    "src": "/images/products/pdf-page-15.jpg",
+    "label": "USB-C hub and cables"
+  },
+  {
+    "page": 16,
+    "src": "/images/products/pdf-page-16.jpg",
+    "label": "Belkin adapter"
+  },
+  {
+    "page": 17,
+    "src": "/images/products/pdf-page-17.jpg",
+    "label": "USB-C adapter"
+  },
+  {
+    "page": 18,
+    "src": "/images/products/pdf-page-18.jpg",
+    "label": "USB-C hub"
+  },
+  {
+    "page": 19,
+    "src": "/images/products/pdf-page-19.jpg",
+    "label": "USB-C adapter"
+  },
+  {
+    "page": 20,
+    "src": "/images/products/pdf-page-20.jpg",
+    "label": "Phone case"
+  },
+  {
+    "page": 21,
+    "src": "/images/products/pdf-page-21.jpg",
+    "label": "Phone case"
+  },
+  {
+    "page": 22,
+    "src": "/images/products/pdf-page-22.jpg",
+    "label": "Laptop sleeve"
+  },
+  {
+    "page": 23,
+    "src": "/images/products/pdf-page-23.jpg",
+    "label": "Laptop sleeve"
+  },
+  {
+    "page": 24,
+    "src": "/images/products/pdf-page-24.jpg",
+    "label": "Phone case"
+  },
+  {
+    "page": 25,
+    "src": "/images/products/pdf-page-25.jpg",
+    "label": "Laptop sleeve"
+  },
+  {
+    "page": 26,
+    "src": "/images/products/pdf-page-26.jpg",
+    "label": "Laptop sleeve"
+  },
+  {
+    "page": 27,
+    "src": "/images/products/pdf-page-27.jpg",
+    "label": "Anker charging accessory"
+  },
+  {
+    "page": 28,
+    "src": "/images/products/pdf-page-28.jpg",
+    "label": "Wireless power bank"
+  },
+  {
+    "page": 29,
+    "src": "/images/products/pdf-page-29.jpg",
+    "label": "Power bank"
+  },
+  {
+    "page": 30,
+    "src": "/images/products/pdf-page-30.jpg",
+    "label": "Power bank"
+  },
+  {
+    "page": 31,
+    "src": "/images/products/pdf-page-31.jpg",
+    "label": "Logitech mouse"
+  },
+  {
+    "page": 32,
+    "src": "/images/products/pdf-page-32.jpg",
+    "label": "Wireless mouse"
+  },
+  {
+    "page": 33,
+    "src": "/images/products/pdf-page-33.jpg",
+    "label": "Logitech MX mouse"
+  },
+  {
+    "page": 34,
+    "src": "/images/products/pdf-page-34.jpg",
+    "label": "USB-C cable"
+  },
+  {
+    "page": 35,
+    "src": "/images/products/pdf-page-35.jpg",
+    "label": "Anker USB-C cable"
+  },
+  {
+    "page": 36,
+    "src": "/images/products/pdf-page-36.jpg",
+    "label": "Anker USB-C cable"
+  },
+  {
+    "page": 37,
+    "src": "/images/products/pdf-page-37.jpg",
+    "label": "Wireless mouse"
+  },
+  {
+    "page": 38,
+    "src": "/images/products/pdf-page-38.jpg",
+    "label": "Wireless earbuds"
+  },
+  {
+    "page": 39,
+    "src": "/images/products/pdf-page-39.jpg",
+    "label": "USB-C cable"
+  },
+  {
+    "page": 40,
+    "src": "/images/products/pdf-page-40.jpg",
+    "label": "Neckband earphones"
+  },
+  {
+    "page": 41,
+    "src": "/images/products/pdf-page-41.jpg",
+    "label": "Wireless earbuds"
+  },
+  {
+    "page": 42,
+    "src": "/images/products/pdf-page-42.jpg",
+    "label": "Anker charger and cable"
+  },
+  {
+    "page": 43,
+    "src": "/images/products/pdf-page-43.jpg",
+    "label": "Charging cable accessory"
+  },
+  {
+    "page": 44,
+    "src": "/images/products/pdf-page-44.jpg",
+    "label": "Anker wall charger"
+  },
+  {
+    "page": 45,
+    "src": "/images/products/pdf-page-45.jpg",
+    "label": "iPad product view"
+  },
+  {
+    "page": 46,
+    "src": "/images/products/pdf-page-46.jpg",
+    "label": "iPad product view"
+  },
+  {
+    "page": 47,
+    "src": "/images/products/pdf-page-47.jpg",
+    "label": "USB-C charging accessory"
+  },
+  {
+    "page": 48,
+    "src": "/images/products/pdf-page-48.jpg",
+    "label": "Wireless earbuds"
+  },
+  {
+    "page": 49,
+    "src": "/images/products/pdf-page-49.jpg",
+    "label": "MacBook product view"
+  },
+  {
+    "page": 50,
+    "src": "/images/products/pdf-page-50.jpg",
+    "label": "MacBook product view"
+  },
+  {
+    "page": 51,
+    "src": "/images/products/pdf-page-51.jpg",
+    "label": "MacBook product view"
+  },
+  {
+    "page": 52,
+    "src": "/images/products/pdf-page-52.jpg",
+    "label": "iPad product view"
+  },
+  {
+    "page": 53,
+    "src": "/images/products/pdf-page-53.jpg",
+    "label": "Samsung Galaxy phone product view"
+  },
+  {
+    "page": 54,
+    "src": "/images/products/pdf-page-54.jpg",
+    "label": "Samsung Galaxy phone product view"
+  },
+  {
+    "page": 55,
+    "src": "/images/products/pdf-page-55.jpg",
+    "label": "Tablet accessory"
+  },
+  {
+    "page": 56,
+    "src": "/images/products/pdf-page-56.jpg",
+    "label": "Samsung Galaxy S24 product view"
+  },
+  {
+    "page": 57,
+    "src": "/images/products/pdf-page-57.jpg",
+    "label": "Samsung Galaxy S24 product view"
+  }
+]

@@ -1,0 +1,411 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #263247;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #172033;
+    color: white;
+    min-height: 70px;
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #e9bd55;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar nav a:hover {
+    color: #e9bd55;
+}
+
+.navbar button {
+    background: #e9bd55;
+    border: none;
+    padding: 10px 17px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* MAIN */
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+/* PROFILE BANNER */
+.profile-banner {
+    background: linear-gradient(120deg, #172033, #344d73);
+    color: white;
+    padding: 35px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+}
+
+.avatar {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background: #e9bd55;
+    color: #172033;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.profile-heading {
+    flex: 1;
+}
+
+.profile-heading h1 {
+    font-size: 29px;
+    margin-bottom: 8px;
+}
+
+.profile-heading p {
+    margin-bottom: 9px;
+    color: #e1e6ef;
+}
+
+.profile-heading small {
+    color: #d0d7e4;
+}
+
+.account-status {
+    background: rgba(255,255,255,.12);
+    padding: 12px 17px;
+    border-radius: 25px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    background: #55d98a;
+    border-radius: 50%;
+    margin-right: 7px;
+}
+
+/* DASHBOARD */
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,.06);
+}
+
+.card-icon {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.dashboard-card h3 {
+    margin-bottom: 9px;
+}
+
+.dashboard-card p {
+    color: #737d8e;
+    margin-bottom: 17px;
+}
+
+.dashboard-card button,
+.dashboard-card a {
+    display: inline-block;
+    background: #172f55;
+    color: white;
+    text-decoration: none;
+    border: none;
+    padding: 10px 17px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* CONTENT CARDS */
+.content-card {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    margin-bottom: 23px;
+    box-shadow: 0 3px 15px rgba(0,0,0,.05);
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.section-header h2,
+.content-card h2 {
+    margin-bottom: 8px;
+}
+
+.section-header p,
+.content-card > p {
+    color: #7b8492;
+}
+
+.edit-btn {
+    background: #e9bd55;
+    color: #172033;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* FORM */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.input-group label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d9deea;
+    background: #f8f9fc;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: #315a91;
+}
+
+.input-group input:disabled {
+    color: #596273;
+    cursor: not-allowed;
+}
+
+.full-width {
+    grid-column: span 2;
+}
+
+/* FORM BUTTONS */
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.cancel-btn,
+.save-btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cancel-btn {
+    background: #e5e8ef;
+    color: #263247;
+}
+
+.save-btn {
+    background: #172f55;
+    color: white;
+}
+
+#message {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* ACCOUNT INFORMATION */
+.info-list {
+    margin-top: 20px;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 16px 5px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.info-item span {
+    color: #737d8e;
+}
+
+.info-item strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+/* ADDRESS */
+.address-box {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #f7f8fc;
+    padding: 22px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.address-icon {
+    font-size: 32px;
+}
+
+.address-box h3 {
+    margin-bottom: 8px;
+}
+
+.address-box p {
+    color: #737d8e;
+    line-height: 1.6;
+}
+
+/* SECURITY */
+.security-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.security-card > div > p,
+.security-details p {
+    color: #737d8e;
+    margin-top: 7px;
+}
+
+.security-details {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    background: #f7f8fc;
+    padding: 17px;
+    border-radius: 9px;
+}
+
+.security-details span {
+    font-size: 25px;
+}
+
+/* FOOTER */
+footer {
+    background: #172033;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 35px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar nav {
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: span 1;
+    }
+
+    .profile-banner {
+        padding: 25px;
+    }
+
+    .security-card {
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 94%;
+    }
+
+    .content-card {
+        padding: 19px;
+    }
+
+    .info-item {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .info-item strong {
+        text-align: left;
+    }
+}

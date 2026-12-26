@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#dbeafe"><title>Secure Checkout | REYA MART</title>
+<link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/liquid-glass.css">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/images/reya-icon.svg" type="image/svg+xml"></head>
+<body>
+<header class="top"><a class="logo" href="/">REYA<span>MART</span></a><nav><a href="/products.html">Shop</a><a href="/cart.html">Cart</a><a href="/orders.html">My Orders</a></nav></header>
+<main class="wrap checkout-wrap">
+<p class="eyebrow">SECURE CHECKOUT</p><h1>Delivery & payment</h1>
+<div class="checkout-grid">
+<form id="checkoutForm" class="panel checkout-panel">
+<h2>Delivery details</h2>
+<label for="shippingAddress">Full delivery address</label>
+<textarea id="shippingAddress" name="shippingAddress" rows="5" minlength="10" maxlength="500" required placeholder="House / flat number, street, area, city, state and PIN code"></textarea>
+<h2 class="payment-heading">Choose payment method</h2>
+<div class="payment-options" role="radiogroup" aria-label="Payment method">
+  <label class="payment-option"><input type="radio" name="paymentMethod" value="upi" checked><span class="payment-option-icon">↗</span><span><strong>UPI</strong><small>Google Pay, PhonePe, Paytm and supported UPI apps</small></span></label>
+  <label class="payment-option"><input type="radio" name="paymentMethod" value="card"><span class="payment-option-icon">▣</span><span><strong>Credit / Debit Card</strong><small>Visa, Mastercard and supported cards</small></span></label>
+  <label class="payment-option"><input type="radio" name="paymentMethod" value="cod"><span class="payment-option-icon">₹</span><span><strong>Cash on Delivery</strong><small>Pay when your order is delivered</small></span></label>
+</div>
+<p class="muted" id="paymentHint">UPI payment is securely processed by Razorpay.</p>
+<button id="payButton" class="primary" type="submit">Continue with UPI</button>
+<p id="checkoutMessage" class="message" role="status"></p>
+</form>
+<aside class="panel checkout-panel"><h2>Order summary</h2><div id="checkoutItems" class="checkout-items">Loading cart…</div>
+<div class="summary-divider"></div><div class="summary-row"><span>Subtotal</span><strong id="checkoutSubtotal">—</strong></div>
+<div class="summary-row"><span>Shipping</span><strong>Free</strong></div><div class="summary-row total-row"><span>Total</span><strong id="checkoutTotal">—</strong></div>
+<p class="muted">UPI and card payments use Razorpay test mode. COD orders are recorded directly by REYA MART.</p></aside>
+</div></main>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script src="/js/checkout.js"></script><script src="/js/theme.js"></script>
+<script src="/js/pwa.js"></script>
+</body></html>

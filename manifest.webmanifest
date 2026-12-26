@@ -1,0 +1,17 @@
+{
+  "name": "REYA MART",
+  "short_name": "REYA MART",
+  "description": "Shop smarter with REYA MART",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eaf2ff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/images/reya-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
